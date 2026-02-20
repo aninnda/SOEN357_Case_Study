@@ -1,0 +1,103 @@
+/* ============================
+   GLOBAL STYLES — VitalSync Case Study
+   Colorful & Bold Theme
+   ============================ */
+
+:root {
+  /* Primary palette */
+  --coral: #FF6B6B;
+  --coral-dark: #E85555;
+  --teal: #00C9A7;
+  --teal-dark: #00A88A;
+  --blue: #4361EE;
+  --blue-dark: #3651D4;
+  --purple: #7B2FF7;
+  --purple-dark: #6A1FE0;
+  --yellow: #FFC145;
+  --yellow-dark: #E5A830;
+  --pink: #FF6FB7;
+  --mint: #A0FFD6;
+
+  /* Neutrals */
+  --dark: #1A1A2E;
+  --dark-lighter: #232342;
+  --gray-900: #2D2D44;
+  --gray-700: #555577;
+  --gray-500: #8888AA;
+  --gray-300: #C0C0DD;
+  --gray-100: #F0F0FA;
+  --white: #FFFFFF;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #4361EE 0%, #7B2FF7 50%, #FF6B6B 100%);
+  --gradient-coral: linear-gradient(135deg, #FF6B6B, #FF6FB7);
+  --gradient-teal: linear-gradient(135deg, #00C9A7, #4361EE);
+  --gradient-purple: linear-gradient(135deg, #7B2FF7, #4361EE);
+  --gradient-warm: linear-gradient(135deg, #FFC145, #FF6B6B);
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --section-padding: 100px 0;
+  --container-width: 1100px;
+
+  /* Misc */
+  --radius: 16px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--dark);
+  background: var(--white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+  color: var(--blue);
+}
+
+::selection {
+  background: var(--purple);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--purple);
+  border-radius: 4px;
+}
