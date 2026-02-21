@@ -399,7 +399,7 @@ function Strategy() {
             <div className="journey-cell think-cell">{"\u201CInputting all these doses is tedious. I hope I don\u2019t miss anything.\u201D"}</div>
             <div className="journey-cell think-cell">{"\u201CAnother notification? I\u2019m in a meeting, I don\u2019t have time for a complex app!\u201D"}</div>
             <div className="journey-cell think-cell">{"\u201CThat \u2018one-tap\u2019 log was actually really fast. I\u2019m already back to my meeting.\u201D"}</div>
-            <div className="journey-cell think-cell">{"\u201CI have a quick question for Dr. Aris\u2014glad I don\u2019t have to spend 20 minutes on hold.\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI have a quick question for Dr. Aris glad I don\u2019t have to spend 20 minutes on hold.\u201D"}</div>
             <div className="journey-cell think-cell">{"\u201CI haven\u2019t missed a single dose this week. I finally feel in control.\u201D"}</div>
           </div>
 
@@ -445,6 +445,77 @@ function Strategy() {
             <div className="journey-feel positive">Relieved</div>
             <div className="journey-feel positive">Supported</div>
             <div className="journey-feel positive">Empowered</div>
+          </div>
+        </div>
+
+        {/* ——— Arthur's Journey Table ——— */}
+        <div className="journey-table fade-in" style={{ marginBottom: '60px' }}>
+          <div className="journey-table-title">User Journey: Arthur's Health Management Experience</div>
+
+          {/* Header row */}
+          <div className="journey-header-row">
+            <div className="journey-header-cell">Category</div>
+            <div className="journey-header-cell">Initial Onboarding</div>
+            <div className="journey-header-cell">Accessibility Setup</div>
+            <div className="journey-header-cell">Appointment Prep</div>
+            <div className="journey-header-cell">Managing a Flare-up</div>
+            <div className="journey-header-cell">Care Communication</div>
+            <div className="journey-header-cell">Monthly Review</div>
+          </div>
+
+          {/* Think row */}
+          <div className="journey-row-group">
+            <div className="journey-row-label think">Think</div>
+            <div className="journey-cell think-cell">{"\u201CMy doctor wants me to track my heart failure, but I hope this isn\u2019t too complicated for me.\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI need these buttons to be bigger. My hands are quite stiff this morning.\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI have blood work tomorrow. Did the specialist say I needed to fast?\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI\u2019m feeling a bit dizzy. Let me log my blood pressure quickly before I forget.\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI have a question about this new side effect, but I don\u2019t want to wait on hold for an hour.\u201D"}</div>
+            <div className="journey-cell think-cell">{"\u201CI have all my trends ready for my doctor. I finally feel like I\u2019m in the driver\u2019s seat.\u201D"}</div>
+          </div>
+
+          {/* Arrow row */}
+          <div className="journey-arrow-row">
+            <div className="spacer"></div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+          </div>
+
+          {/* Does row */}
+          <div className="journey-row-group">
+            <div className="journey-row-label does">Does</div>
+            <div className="journey-cell">Downloads VitalSync and begins the account creation process.</div>
+            <div className="journey-cell">Toggles the Accessibility Overlay to enable high-contrast visuals and oversized touch targets.</div>
+            <div className="journey-cell">Uses the Appointment Hub to check his automated &ldquo;Prep Checklist&rdquo; for tomorrow&rsquo;s visit.</div>
+            <div className="journey-cell">Uses the high-contrast dashboard to log his vitals and confirm his morning medications.</div>
+            <div className="journey-cell">Sends a secure asynchronous message to his care team via the Communication Portal.</div>
+            <div className="journey-cell">Generates a comprehensive PDF Health Report to share during his specialist consultation.</div>
+          </div>
+
+          {/* Arrow row */}
+          <div className="journey-arrow-row">
+            <div className="spacer"></div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+            <div className="journey-arrow">{"\u2B07"}</div>
+          </div>
+
+          {/* Feels row */}
+          <div className="journey-row-group" style={{ paddingBottom: '20px' }}>
+            <div className="journey-row-label feels">Feels</div>
+            <div className="journey-feel negative">Apprehensive</div>
+            <div className="journey-feel positive">Relieved</div>
+            <div className="journey-feel positive">Prepared</div>
+            <div className="journey-feel positive">Supported</div>
+            <div className="journey-feel positive">Heard</div>
+            <div className="journey-feel positive">Independent</div>
           </div>
         </div>
 
